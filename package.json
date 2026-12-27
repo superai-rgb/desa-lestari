@@ -1,0 +1,22 @@
+{
+  "name": "desa-lestari",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "aset": "python3 tools/buat_atlas.py sumber/assets_nusantara.json"
+  },
+  "dependencies": {
+    "@fontsource-variable/baloo-2": "^6.0.1",
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.185.4",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
